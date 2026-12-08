@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robot - Raw WebGL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- The 3D picture is drawn into this one canvas. -->
+  <canvas id="gl"></canvas>
+
+  <!-- One row per joint: the joint's name, then a button for each direction.
+       data-joint is the angle it changes in script.js, data-dir is the way. -->
+  <div id="buttons">
+    <span>Head</span>
+    <button data-joint="head" data-dir="-1">left</button>
+    <button data-joint="head" data-dir="1">right</button>
+
+    <span>Robot</span>
+    <button data-joint="turn" data-dir="-1">left</button>
+    <button data-joint="turn" data-dir="1">right</button>
+
+    <span>Right arm</span>
+    <button data-joint="armR" data-dir="1">up</button>
+    <button data-joint="armR" data-dir="-1">down</button>
+
+    <span>Left arm</span>
+    <button data-joint="armL" data-dir="1">up</button>
+    <button data-joint="armL" data-dir="-1">down</button>
+
+    <span>Right elbow</span>
+    <button data-joint="elbowR" data-dir="1">bend</button>
+    <button data-joint="elbowR" data-dir="-1">straighten</button>
+
+    <span>Left elbow</span>
+    <button data-joint="elbowL" data-dir="1">bend</button>
+    <button data-joint="elbowL" data-dir="-1">straighten</button>
+
+    <span>Right leg</span>
+    <button data-joint="legR" data-dir="1">forward</button>
+    <button data-joint="legR" data-dir="-1">back</button>
+
+    <span>Left leg</span>
+    <button data-joint="legL" data-dir="1">forward</button>
+    <button data-joint="legL" data-dir="-1">back</button>
+
+    <span>Walk</span>
+    <button id="walk">Walk</button>
+    <button id="stop">Stop</button>
+
+    <button id="reset">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
